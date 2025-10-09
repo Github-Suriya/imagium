@@ -1,0 +1,59 @@
+.imagium-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, 0.5);
+  color: white;
+  border: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  transition: background-color 0.3s ease;
+}
+
+.imagium-arrow:hover {
+  background: rgba(0, 0, 0, 0.8);
+}
+
+.imagium-arrow-prev {
+  left: 10px;
+}
+
+.imagium-arrow-next {
+  right: 10px;
+}
+
+.imagium-dots {
+  position: absolute;
+  bottom: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 8px;
+  z-index: 10;
+}
+
+.imagium-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(255, 255, 255, 0.5);
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.imagium-dot.active {
+  background: white;
+  transform: scale(1.2);
+}
+
+.imagium-dot:hover {
+  background: rgba(255, 255, 255, 0.8);
+}

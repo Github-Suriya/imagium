@@ -1,0 +1,47 @@
+{
+  "name": "imagium",
+  "version": "1.0.0",
+  "description": "A lightweight, customizable carousel/slider for modern web applications",
+  "main": "dist/imagium.js",
+  "module": "dist/imagium.esm.js",
+  "unpkg": "dist/imagium.min.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && npm run build:types",
+    "build:types": "tsc --emitDeclarationOnly",
+    "prepublishOnly": "npm run build",
+    "test": "vitest"
+  },
+  "keywords": [
+    "carousel",
+    "slider",
+    "slideshow",
+    "image-carousel",
+    "lightweight",
+    "vanilla-js",
+    "typescript"
+  ],
+  "author": "Your Name <your.email@example.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Github-Suriya/imagium"
+  },
+  "homepage": "https://github.com/Github-Suriya/imagium#readme",
+  "bugs": {
+    "url": "https://github.com/Github-Suriya/imagium/issues"
+  },
+  "devDependencies": {
+    "@types/jsdom": "^27.0.0",
+    "@vitejs/plugin-react": "^5.0.4",
+    "jsdom": "^27.0.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.1.9",
+    "vitest": "^3.2.4"
+  }
+}
