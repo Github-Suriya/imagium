@@ -1,5 +1,9 @@
 # Imagium 🖼️
 
+[![CI](https://github.com/Github-Suriya/imagium/actions/workflows/ci.yml/badge.svg)](https://github.com/Github-Suriya/imagium/actions/workflows/ci.yml)
+[![npm version](https://img.shields.io/npm/v/imagium.svg)](https://www.npmjs.com/package/imagium)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+
 A lightweight, customizable, and modern carousel/slider for web applications.
 
 ## Features
